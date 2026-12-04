@@ -20,10 +20,13 @@ author_profile: true
 
 ## Refereed Journals
 
-14. L. Cassan, Q. Bonassies, S. Ricci, A. Piacentini, T. H. Nguyen, and R. Rodriguez Suquet, **Flood mapping with remote sensing data and simple hydraulic model, Flood Extent Estimation Technic (FEET)**, submitted to J. Hydrol. [Under review].
+16. S. Ricci et al, **Addressing Nonlinear Water-Level and Flood-Extent Relationship in Ensemble-Based Data Assimilation: Case Studies of the Ohio and Garonne Rivers**, submitted to *Adv. Water Resour.* [Under review].
 
-13. M. Montella, C. Bossung, T. H. Nguyen, M. Chini, J. F. Iffly, T. Udelhoven, J. Kubanek, Z. Szantoi, M. Machwitz, **Multi-source Data 
-Assimilation of Sentinel-2 Reflectance and Smap Soil Moisture Into APSIM for Maize Biomass Estimation**, *Precision Agriculture*, vol. 27, 147, 2026.<br>
+15. T. Jia, X. Lou, Y. Li, Z. Li, F. Tügel, T. H. Nguyen, F. Tian, X. Chen, A. Kurishbayev, and T. Liu, **Flood Inundation Mapping from Satellite Images with Vision-Language Models**, submitted to *Int. J. Appl. Earth Obs. Geoinf.* [Under review].
+
+14. L. Cassan, Q. Bonassies, S. Ricci, A. Piacentini, T. H. Nguyen, and R. Rodriguez Suquet, **Flood mapping with remote sensing data and simple hydraulic model, Flood Extent Estimation Technic (FEET)**, submitted to *J. Hydrol.* [Under review].
+
+13. M. Montella, C. Bossung, T. H. Nguyen, M. Chini, J. F. Iffly, T. Udelhoven, J. Kubanek, Z. Szantoi, M. Machwitz, **Multi-source Data Assimilation of Sentinel-2 Reflectance and Smap Soil Moisture Into APSIM for Maize Biomass Estimation**, *Precision Agriculture*, vol. 27, 147, 2026.<br>
 DOI: 10.1007/s11119-026-10442-6
 \[[Publication](https://link.springer.com/article/10.1007/s11119-026-10442-6)\] \[[ResearchSquare](https://www.researchsquare.com/article/rs-9073727/v1)\]
 
